@@ -15,7 +15,7 @@
 |12| Should the set alarm be displayed?| yes| function |
 |13| should the alarm clock have provision to adjust the time|  yes  | function |
 
-### Objectives
+### Objectives:
 |SL.No| Objectives    |
 |-----|---------------|
 |1| The morning alarm should be digital |
