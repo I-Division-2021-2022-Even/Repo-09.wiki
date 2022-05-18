@@ -15,7 +15,14 @@ Set The alarm. The alarm rings at the set time. It turns off only when the key i
 5.Wire ( double insulated core and jumper)<br>
 6.Project Box<br>
 7.Heatshrink /electrical tape<br>
-
+8.SPST Key switch <br>
+ for making the clock unpluggable you will need:<br>
+9.2N3904 transistor<br>
+10.buzzer (6 - 12V)<br>
+11.multimeter<br>
+### modifications:
+1.In this project readymade digital alarm clock is used, instead we can build  a Arduino based alarm clock<br>
+2.This clock is electricity based instead we can try to make battery based.<br>
 ## 2.Water Spraying alarm
 ### Source:
 https://www.youtube.com/watch?v=7SykZeTU4hY
@@ -30,19 +37,6 @@ https://www.youtube.com/watch?v=7SykZeTU4hY
 6.Crocodile clips<br>
 ### Working:
 The servo to trigger the water spray by pushing against the trigger from the front. Change the servo’s position to back of the water spray for a pulling mechanism which would be more efficient in triggering the water spray. This change in design ensured that proper functioning 
-
-
-
-8.SPST Key switch <br>
-
- for making the clock unpluggable you will need:<br>
-9.2N3904 transistor<br>
-10.buzzer (6 - 12V)<br>
-11.multimeter<br>
-### modifications:<br>
-1.In this project readymade digital alarm clock is used, instead we can build  a Arduino based alarm clock<br>
-2.This clock is electricity based instead we can try to make battery based.<br>
-
 ## 3.Digital alarm clock:
 ### Source:
 https://create.arduino.cc/projecthub/FANUEL_CONRAD/arduino-based-digital-alarm-clock-a0cb7d
@@ -55,4 +49,24 @@ https://create.arduino.cc/projecthub/FANUEL_CONRAD/arduino-based-digital-alarm-c
 4.Buzzer
 5.UTSOURCE rtc
 6.Breadboard
+### Working :
+The system uses 1302 RTC module with an onboard battery to store the time data. Using this technique, the system can continue running even if the external power supply experiences interruptions, without losing time data. The system also allows the user to set alarm through the 4*4 keypad membrane. The alarm can be activated and deactivated at any time depending on the user's interest. The alarm tone can also be changed to suit the interest of the user.
+## 4.DIY shock alarm
+### Source:
+https://youtu.be/i9CSROhg_Bs
+### Image:
+![image](https://user-images.githubusercontent.com/105065886/169068312-1cb7d32c-a04b-48a3-9618-bc9dab171b37.png)
+### Components:
+1.Transformer<br>
+2.NPN transistor<br>
+3.connecting wire<br>
+4.alarm watch <br>
+5.12v battery<br>
+### Working
+Gives mild shock to the user when alarm rings
+### Mechanism/ principal involved:
+A small current entering the base is amplified to produce a large collector and emitter current using NPN transistor.
+
+
+
 
