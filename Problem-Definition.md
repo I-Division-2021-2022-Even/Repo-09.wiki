@@ -1,20 +1,20 @@
 ### Need statement:
 |SL. No| Questions| answers| objective/constraint/function|
 |------|----------|--------|------------------------------|
-|1| whether the alarm clock should be analog or digital?|Digital|objective|  
-|2| Do you prefer a wall mounted or table morning alarm?|Table|objective|  
-|3|Do you need battery or electricity operated morning alarm?|Battery operated|objective|  
-|4| should the alarm be manually set ?|yes|fuction|  
-|5| what is the budget range?|  |constraint|  
-|6| Should alarm have user-friendly controls?|yes| objective |  
-|7| What should be the dimension of morning alarm?|within 2 feet*2feet| constraint |  
-|8| should the alarm be effective in waking up the person?| yes | objective |  
-|9| Do you want it to be portable?|yes  | objective |  
-|10| Should the alarm clock have low maintenance?| yes |objective  |  
-|11| Should clock have unique feature of alarm other than normal beep?| yes | objective |  
-|12| Should the set alarm be displayed?| yes| function |
-|13| should the alarm clock have provision to adjust the time|  yes  | function |
-|14|should the alarm clock indicate ON/OFF state of the clock|yes|function|
+|1| Whether the alarm clock should be analog or digital?|Digital|Objective|  
+|2| Do you prefer a wall mounted or table morning alarm?|Table|Objective|  
+|3| Do you need battery or electricity operated morning alarm?|Battery operated|Objective|  
+|4| Should the alarm be manually set ?|Yes|Function|  
+|5| What is the budget range?|  |Constraint|  
+|6| Should alarm have user-friendly controls?|Yes|Objective|  
+|7| What should be the dimension of morning alarm?|Within 2 feet*2feet|Constraint|  
+|8| Should the alarm be effective in waking up the person?|Yes|Objective|  
+|9| Do you want it to be portable?|Yes|Objective|  
+|10| Should the alarm clock have low maintenance?|Yes|Objective|  
+|11| Should clock have unique feature of alarm other than normal beep?|Yes|Objective|  
+|12| Should the set alarm be displayed?|Yes|Function|
+|13| Should the alarm clock have provision to adjust the time|Yes|Function |
+|14| Should the alarm clock indicate ON/OFF state of the clock|Yes|Function|
 
 ### Objectives:
 |SL.No| Objectives    |
