@@ -24,7 +24,20 @@
 |4| It should have user friendly controls |
 |5| It should be effective in waking up the person |
 |6| It should be portable |
-|7| It should have low maintainance |
+|7| It should have low maintenance |
 |8| It should have unique feature of alarm other than normal beep |
 ### Problem Definition 1.1:
-design a digital 
+design a digital morning alarm which is digital.It should be table mounted and battery operated.It should have user friendly controls and should be effective in waking up the person.It should be portable and should have low maintenance.It should have unique feature of alarmimg other than normal beep
+### Constraints:
+|SL No|Constraints   |
+|-----|--------------|
+|1| The dimension of morning alarm should be within within 2 feet*2feet |
+|2| Its budget should be within  |
+### Problem Definition:
+The dimension of morning alarm should be within within 2 feet*2feet.Its budget range should be
+###Functions:
+|SL No| Functions|
+|-----|----------|
+|1| It should have provision to set alarm manually  |
+|2|It should display the set alarm  |   
+|3|It should have provision to adjust the time of the clock|  
