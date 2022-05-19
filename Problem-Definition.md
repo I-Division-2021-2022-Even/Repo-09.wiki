@@ -26,3 +26,5 @@
 |6| It should be portable |
 |7| It should have low maintainance |
 |8| It should have unique feature of alarm other than normal beep |
+### Problem Definition 1.1:
+design a digital 
