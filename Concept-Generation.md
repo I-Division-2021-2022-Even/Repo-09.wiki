@@ -13,6 +13,7 @@
 |9|Turning off the alarm   |Provision to turn off the alarm    |
 |10| Powering the clock  |  System to power the clock  |
 ## Function tree:
+![Screenshot (8)](https://user-images.githubusercontent.com/105065886/169355833-7afb8e97-6826-48c8-85d1-064ebd0480f9.png)
 
 
 ## Morphological chart:
