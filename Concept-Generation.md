@@ -10,7 +10,7 @@
 |6|   |indicate the alarm state(on/off)    |
 |7|   |   action of the alarm |
 |8|   | display the set alarm time   |
-|9|Turning Off the alarm   |provision to turn off the alarm    |
+|9|Turning off the alarm   |provision to turn off the alarm    |
 |10| Powering the clock  |  system to power the clock  |
 ## Function tree:
 
