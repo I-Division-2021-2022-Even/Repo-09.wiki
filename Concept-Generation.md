@@ -19,6 +19,7 @@
 ## Morphological chart:
 ![Screenshotgithub](https://user-images.githubusercontent.com/105065886/169353648-85e82556-21d2-461e-a3ba-f10e3c32fdd4.png)
 
-
+## Generated concepts
+### Design 1:
 
 
