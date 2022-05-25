@@ -20,6 +20,15 @@
 ![Screenshotgithub](https://user-images.githubusercontent.com/105065886/169353648-85e82556-21d2-461e-a3ba-f10e3c32fdd4.png)
 
 ## Generated concepts
-### Design 1:
+### Design 1:Ball dropping alarm
+![IMG20220524152626](https://user-images.githubusercontent.com/105065886/170180979-532ace0c-586a-47d2-a44c-e07084a94241.jpg)
+### Design 2: Water spraying alarm
+![IMG20220524152516](https://user-images.githubusercontent.com/105065886/170181092-07ffe6c4-571d-4def-a09a-e9af1e9dc6a3.jpg)
+### Design 3:Shock alarm
+![IMG20220524152606](https://user-images.githubusercontent.com/105065886/170181219-60e35f59-98af-412c-bb4f-39860ab2fed4.jpg)
+### Design 4: Slapping alarm
+![IMG20220524152610](https://user-images.githubusercontent.com/105065886/170181327-5d04c826-6e87-4e5c-aa59-eb19088d6162.jpg)
+
+
 
 
