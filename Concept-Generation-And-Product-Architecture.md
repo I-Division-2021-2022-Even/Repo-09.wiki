@@ -10,4 +10,9 @@
 
 ## Product Architecture :
 ### i)Function Clustering
+![Screenshot (16)](https://user-images.githubusercontent.com/105065886/170527060-51f355ba-7325-4134-b625-224155811bc8.png)
+
 ### ii)Interaction between subsystems 
+![Screenshot (17)](https://user-images.githubusercontent.com/105065886/170527775-848ef01c-3b15-406f-b7ad-6934ca76b08c.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/105065886/170527831-b3493a69-1742-41e4-880a-cd250e4eac2a.png)
+
