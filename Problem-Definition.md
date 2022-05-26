@@ -1,4 +1,5 @@
 ### Need statement:
+ Morning Alarm
 |SL. No| Questions| answers| objective/constraint/function|
 |------|----------|--------|------------------------------|
 |1| Whether the alarm clock should be analog or digital?|Digital|Objective|  
@@ -15,7 +16,13 @@
 |12| Should the set alarm be displayed?|Yes|Function|
 |13| Should the alarm clock have provision to adjust the time|Yes|Function |
 |14| Should the alarm clock indicate ON/OFF state of the clock|Yes|Function|
-
+### Observations from literature survey:
+|Sl.No| Observations from Surveys| Requirements |
+|-----|--------------------------|--------------|
+|1| type of morning alarm| A digital morning alarm is required |
+|2|energy backup| A battery operated morning alarm is required |
+|3| Effectiveness| A morning alarm effective in waking up the user is required|
+|4| Feature of alarm| A morning alarm with unique feature of alarm other than beep is required|
 ### Objectives:
 |SL.No| Objectives    |
 |-----|---------------|
