@@ -67,6 +67,15 @@ Gives mild shock to the user when alarm rings
 ### Mechanism/ principal involved:
 A small current entering the base is amplified to produce a large collector and emitter current using NPN transistor.
 
+## 5)Puzzle alarm clock:
+### sources:
+https://www.youtube.com/watch?v=C7TihoHf_hM <br>
+https://www.youtube.com/watch?v=1oyK1a65_nY <br>
+https://www.cbsnews.com/pictures/10-offbeat-alarm-clocks-to-wake-a-heavy-sleeper/ <br>
+### images:
+![image](https://user-images.githubusercontent.com/105065886/170511846-6173b3bd-6ef3-438a-9eb5-f7852f41e794.png)
+![image](https://user-images.githubusercontent.com/105065886/170512682-b5c50979-aaba-4fef-9f9c-5827d9480d48.png)
+
 
 
 
